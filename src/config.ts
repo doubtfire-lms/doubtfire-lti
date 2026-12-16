@@ -35,6 +35,8 @@ if (
 // Same name as in the Rails API; INTERNAL_SYNC_KEY is the old name, still read for existing deployments
 const LTI_INTERNAL_SYNC_KEY: string | undefined =
   process.env.LTI_INTERNAL_SYNC_KEY || process.env.INTERNAL_SYNC_KEY;
+const LTI_GRADE_RATIONALE_ENABLED =
+  (process.env.LTI_GRADE_RATIONALE_ENABLED ?? 'true').toLowerCase() === 'true';
 
 const LTI_RATE_LIMIT_WINDOW_MS = Number(process.env.LTI_RATE_LIMIT_WINDOW_MS ?? 60_000);
 const LTI_LAUNCH_RATE_LIMIT_MAX = Number(process.env.LTI_LAUNCH_RATE_LIMIT_MAX ?? 20);
@@ -84,6 +86,7 @@ export const Config = {
   LTI_KEY,
   LTI_SHARED_API_SECRET,
   LTI_INTERNAL_SYNC_KEY,
+  LTI_GRADE_RATIONALE_ENABLED,
   LTI_RATE_LIMIT_WINDOW_MS,
   LTI_LAUNCH_RATE_LIMIT_MAX,
   LTI_API_RATE_LIMIT_MAX,

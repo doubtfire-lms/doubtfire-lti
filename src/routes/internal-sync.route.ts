@@ -281,7 +281,7 @@ InternalSyncRoute.post('/internal/units/:unitId/scores', async (req: Request, re
         activityProgress: 'Completed',
         gradingProgress: 'FullyGraded',
         timestamp: new Date().toISOString(),
-        ...(score.comment ? { comment: score.comment } : {}),
+        ...(Config.LTI_GRADE_RATIONALE_ENABLED && score.comment ? { comment: score.comment } : {}),
       });
       results.push({ userId: score.userId, success: true });
     } catch (error) {
