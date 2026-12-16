@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [3.1.0](///compare/v3.0.7...v3.1.0) (2026-12-16)
+
+
+### Features
+
+* omit LMS score comments when grade rationale feedback is disabled be67b4c
+
 ### [3.0.7](///compare/v3.0.6...v3.0.7) (2026-12-09)
 
 ### [3.0.6](///compare/v3.0.5...v3.0.6) (2026-11-11)
